@@ -4,6 +4,15 @@ A one-file fix that lets the classic **SharePod 3.x** iPod manager (the 2010-era
 
 This repository contains **only a configuration file and instructions**. It does **not** include SharePod or any part of it, and it does not modify SharePod in any way. You need your own copy of SharePod.
 
+## Compatible version
+
+| SharePod version | File | Size | SHA-256 | Needs this fix? |
+|---|---|---|---|---|
+| **3.9.6** (x86, .NET 2.0, July 17 2010) | `SharePod.exe` | 5,470,720 bytes | `CD81D8CF4CD6C50E8524B59AB524065983579C73E56721E496C16064492FDCBC` | Yes, tested and confirmed |
+| 4.2.0.0 (Macroplant, 2016) | installer | n/a | n/a | No, it already targets .NET 4 and starts on its own |
+
+You can check your copy in PowerShell with `Get-FileHash .\SharePod.exe`. Other 3.x builds also target .NET 2.0 and should work the same way, but only 3.9.6 has been tested.
+
 ## Why it fails
 
 SharePod 3.x was built for the .NET Framework 2.0 runtime. Windows 10/11 and Windows Server ship with .NET Framework 4.8 but not the older 2.0/3.5 runtime, so the program exits immediately on launch (error `0x80131700`, "could not load the runtime").
