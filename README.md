@@ -9,9 +9,9 @@ This repository contains **only a configuration file and instructions**. It does
 | SharePod version | File | Size | SHA-256 | Needs this fix? |
 |---|---|---|---|---|
 | **3.9.6** (x86, .NET 2.0, July 17 2010) | `SharePod.exe` | 5,470,720 bytes | `CD81D8CF4CD6C50E8524B59AB524065983579C73E56721E496C16064492FDCBC` | Yes, tested and confirmed |
-| 4.2.0.0 (Macroplant, 2016) | installer | n/a | n/a | No, it already targets .NET 4 and starts on its own |
+| 4.2.0.0 (Macroplant, 2016) | installer | n/a | n/a | Not needed in our test, it started on its own |
 
-You can check your copy in PowerShell with `Get-FileHash .\SharePod.exe`. Other 3.x builds also target .NET 2.0 and should work the same way, but only 3.9.6 has been tested.
+You can check your copy in PowerShell with `Get-FileHash .\SharePod.exe`. Other 3.x builds that target .NET 2.0 may work the same way, but only 3.9.6 has been tested.
 
 ## Why it fails
 
